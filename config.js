@@ -13,7 +13,7 @@ export default {
   packname: process.env.PACKNAME || "bot",
   author: process.env.AUTHOR || "ʀᴀʜɪxᴍᴅ",
   THEME: process.env.THEME || "t",
-  giftname: "miku",
+  giftname: "𝐗 𝐑𝐀𝐇𝐈",
   GROUP_LINKS: [],
 
   // ─── Database ──────────────────────────────────
@@ -47,6 +47,6 @@ export default {
   // ─── Sticker downloader (tgsticker plugin) ─────
   // Uses the same bot token unless you set a separate one
   TGTOKEN: process.env.TGTOKEN || process.env.BOT_TOKEN || "",
-  PACK_NAME: process.env.PACKNAME || "x-miku",
-  PACK_AUTHOR: process.env.AUTHOR || "@nightx_rebel",
+  PACK_NAME: process.env.PACKNAME || " x-rahi",
+  PACK_AUTHOR: process.env.AUTHOR || "@Rahi_106",
 };
